@@ -298,7 +298,7 @@
         set align(left)
         v(1fr)
         for (key, section) in _deck.get().sections {
-          if type(section) == str {
+          if type(section) != dictionary {
             section = (title: section)
           }
           let fill = if current == none {
