@@ -18,7 +18,7 @@
 // which is exactly the `figure.figsize` a matplotlib figure needs to fill a slide.
 #let deck-width = 13.333in
 #let deck-height = 7.5in
-#let deck-margin = 1cm
+#let deck-margin = 1.5cm
 #let deck-pad = 0.75cm
 
 // What the whole deck knows about itself, so that the recurring elements do not have to be
@@ -387,14 +387,14 @@
   set enum(spacing: 1em)
   set table(stroke: none)
   show raw.where(block: true): it => block(
-    fill: ugl.gray.lighten(50%),
+    fill: ugl.gray.lighten(65%),
     inset: 0.4cm,
     radius: 0.2cm,
     it,
   )
   show raw.where(block: false): it => highlight(
-    fill: ugl.gray.lighten(50%),
-    stroke: ugl.gray.lighten(50%) + 0.1cm,
+    fill: ugl.gray.lighten(65%),
+    stroke: ugl.gray.lighten(65%) + 0.1cm,
     radius: 0.1cm,
     it,
   )

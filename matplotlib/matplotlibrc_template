@@ -7,3 +7,6 @@ figure.constrained_layout.use: True
 axes.spines.top: False
 axes.spines.right: False
 savefig.dpi: 300
+
+# For reproducible SVG outputs:
+svg.hashsalt: "ugentish"
