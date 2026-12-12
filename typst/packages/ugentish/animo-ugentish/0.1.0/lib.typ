@@ -107,7 +107,7 @@
   let slide-radius = 0.5cm
   let sub-radius = 0.33cm
   let sub-shift = 0.62cm
-  let progstroke = (paint: ugc.gray, thickness: 0.6mm, cap: "round")
+  let progstroke = (paint: ugl.gray, thickness: 0.6mm, cap: "round")
   // The box covers both disks, so that the indicator keeps the same size
   // and lands in the same corner whether or not the subslide disk is drawn.
   let size = slide-radius + sub-shift + sub-radius
@@ -138,7 +138,7 @@
         dy: slide-center.at(1),
         box(width: 0pt, height: 0pt, place(
           center + horizon,
-          text(size: 14pt, weight: "bold", fill: ugc.gray, "H"),
+          text(size: 14pt, fill: ugl.gray, "H"),
         )),
       )
     }
